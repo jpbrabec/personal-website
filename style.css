@@ -63,13 +63,6 @@ a:focus-visible {
 
 /* Header */
 
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 2rem;
-}
-
 h1 {
   color: var(--accent);
   font-size: 2.5rem;
@@ -83,6 +76,7 @@ h1 {
 }
 
 .intro {
+  max-width: 37rem;
   margin-top: 0.75rem;
 }
 
@@ -116,15 +110,6 @@ h1 {
     clip-path: inset(50%);
     white-space: nowrap;
   }
-}
-
-.photo {
-  flex: none;
-  width: 7rem;
-  height: 7rem;
-  border-radius: 6px;
-  object-fit: cover;
-  object-position: 40% 50%;
 }
 
 /* Marks text that still needs to be written. Delete once nothing uses it. */
@@ -242,21 +227,12 @@ h4 {
     padding: 2rem 1.25rem;
   }
 
-  header {
-    gap: 1rem;
-  }
-
   h1 {
     font-size: 1.875rem;
   }
 
   .role {
     font-size: 1.0625rem;
-  }
-
-  .photo {
-    width: 5rem;
-    height: 5rem;
   }
 
   .heading {
