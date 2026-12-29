@@ -11,7 +11,7 @@
   <header>
     <h1>Jake Brabec</h1>
     <p class="role">Software Engineer</p>
-    <p class="intro">A backend software enginieer, specializing in building API and MCP platforms for 3rd party developers.</p>
+    <p class="intro">👋 Hi! I'm a backend software engineer, specializing in building API and MCP platforms for 3rd party developers, with a focus on security and reliability.</p>
     <ul class="contact">
       <li>
         <a href="mailto:jakepbrabec@gmail.com" title="jakepbrabec@gmail.com">
@@ -55,18 +55,19 @@
         <div class="project">
           <h4>Slack MCP Server &amp; “Slackbot” MCP Client</h4>
           <ul class="points">
-            <li>Planned and implemented the MCP server, allowing customers to connect their LLM agents to Slack.</li>
-            <li>Implemented PKCE support for desktop clients like Claude Code.</li>
-            <li>Worked with partners across companies to improve success rate on agent tasks.</li>
-            <li>Built support for Slackbot to call 3rd party MCP servers.</li>
+            <li>Tech lead for Slack's MCP server. Built the MCP framework on top of existing workflow and auth systems, allowing our core team of 5 to quickly build new tools.</li>
+            <li>Added PKCE support, enabling desktop apps like Claude Code or Cursor to authenticate securely with Slack.</li>
+            <li>Worked closely with the frontier AI labs to iterate on MCP server design to improve tool call success rate</li>
+            <li>Planned and built admin approval controls, so Slackbot can only connect to MCP servers which were approved at install time.</li>
+            <li>Oversaw development of Slackbot's OAuth and Dynamic Client Registration (DCR) flow</li>
           </ul>
         </div>
 
         <div class="project">
-          <h4>Slack Platform Workflow Architecture</h4>
+          <h4>Slack Platform Workflow Builder</h4>
           <ul class="points">
-            <li>Planned and implemented critical features for Slack’s event-driven workflow features.</li>
-            <li>Refactored API token and permission checking libraries to have more flexibility and unlock new use cases for customers.</li>
+            <li>Designed and built an "event trigger" system, allowing workflows to automatically trigger when particular events happen in slack</li>
+            <li>Built a new permission model for workflow apps that was more flexible and aligned better with user expectations.</li>
           </ul>
         </div>
 
@@ -74,15 +75,18 @@
           <h4>API Token Enhancements</h4>
           <ul class="points">
             <li>Designed, implemented, and tested the token rotation system for Slack OAuth tokens, allowing 3rd party developers to rotate their tokens periodically and reduce their security risk.</li>
-            <li>Implemented a managed “just-in-time” token feature that allows developers to run Slack apps without needing to handle OAuth tokens themselves.</li>
+            <li>Implemented a managed “just-in-time” token feature that gives apps short-lived tokens alongside event payloads, removing the need for them to build an OAuth flow or store tokens.</li>
           </ul>
         </div>
 
         <div class="project">
           <h4>Events API Refactor &amp; Scaling</h4>
           <ul class="points">
+            <li>Oversaw planning and development of a recovery feature that extended event retries from a few minutes to 24 hours, allowing developers to have higher reliability for critical apps.</li>
+            <li>Overhauled our event routing system to reduce inconsistency in event delivery and better handle complex routing cases (such as multi-workspace shared channels).</li>
             <li>Identified and addressed scalability bottlenecks in the Events API to allow increased throughput, enabling us to support our largest customers.</li>
-            <li>Built out a monitoring system to ensure these upgrades could be safely applied without disruption in traffic.</li>
+            <li>Built out a monitoring system to ensure upgrades could be safely applied without disruption in traffic.</li>
+            <li>Added performance tracing metrics, then led a team that used those metrics to speed up p50 delivery by 4x.</li>
           </ul>
         </div>
       </article>
@@ -98,10 +102,10 @@
         <div class="project">
           <h4>Phone Domain Migration</h4>
           <ul class="points">
+            <li>Redesigned Siri emergency features to reduce accidental 911 calls. Improved the UX for customers calling emergency servcies during an international trip.</li>
             <li>Migrated Siri phone domain from a legacy Java monolith to a modern typescript and objective-c platform.</li>
             <li>Planned and implemented a new client/server communication protocol using protobuf.</li>
             <li>Developed a new API for 3rd party calling apps to better integrate with Siri.</li>
-            <li>Redesigned Siri emergency features to reduce accidental calls and better assist users who are traveling internationally.</li>
           </ul>
         </div>
 
